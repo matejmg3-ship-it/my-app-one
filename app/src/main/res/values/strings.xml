@@ -1,0 +1,76 @@
+<resources>
+    <string name="app_name">matejmailbru</string>
+
+    <!-- Navigation -->
+    <string name="nav_hub">Portals</string>
+    <string name="nav_browser">Browser</string>
+    <string name="nav_saved">Saved</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Hub Screen -->
+    <string name="hub_hero_badge">UNIFIED MAIL PORTAL</string>
+    <string name="hub_hero_title">matejmailbru</string>
+    <string name="hub_hero_subtitle">Access all 7 MatejMail domains and regional cloud nodes from one workspace.</string>
+    <string name="hub_launch_default">Open %1$s</string>
+    <string name="hub_check_all">Check Status</string>
+    <string name="hub_checking">Checking…</string>
+    <string name="hub_search_hint">Filter domains or regions…</string>
+    <string name="hub_section_primary">Primary Domains</string>
+    <string name="hub_section_cloud">Cloud &amp; Regional Nodes</string>
+    <string name="hub_default_badge">Default</string>
+    <string name="hub_status_idle">Tap status check</string>
+    <string name="hub_status_checking">Pinging…</string>
+    <string name="hub_status_online">HTTP %1$d · %2$d ms</string>
+    <string name="hub_status_offline">Offline</string>
+    <string name="hub_empty_search">No MatejMail domains match your filter.</string>
+    <string name="hub_clear_search">Clear filter</string>
+
+    <!-- Browser Screen -->
+    <string name="browser_back_desc">Navigate back</string>
+    <string name="browser_forward_desc">Navigate forward</string>
+    <string name="browser_switch_domain_desc">Switch MatejMail domain</string>
+    <string name="browser_bookmark_add_desc">Save bookmark</string>
+    <string name="browser_bookmark_remove_desc">Remove bookmark</string>
+    <string name="browser_more_desc">Browser options</string>
+    <string name="browser_reload">Reload page</string>
+    <string name="browser_desktop_mode">Desktop site</string>
+    <string name="browser_share">Share link</string>
+    <string name="browser_open_external">Open in external browser</string>
+    <string name="browser_sheet_title">Switch MatejMail Portal</string>
+    <string name="browser_sheet_subtitle">Jump directly to any of the 7 MatejMail websites</string>
+    <string name="browser_error_title">Unable to load page</string>
+    <string name="browser_error_retry">Try Again</string>
+    <string name="browser_error_open_hub">Back to Portals</string>
+    <string name="browser_bookmark_saved">Bookmark saved</string>
+    <string name="browser_bookmark_removed">Bookmark removed</string>
+
+    <!-- Saved Screen -->
+    <string name="saved_title">Saved &amp; Recent</string>
+    <string name="saved_tab_bookmarks">Bookmarks</string>
+    <string name="saved_tab_recent">Recent</string>
+    <string name="saved_empty_bookmarks_title">No bookmarks yet</string>
+    <string name="saved_empty_bookmarks_body">Tap the star icon while browsing any MatejMail portal to save quick links here.</string>
+    <string name="saved_empty_recent_title">No recent visits</string>
+    <string name="saved_empty_recent_body">Portals and pages you open in the in-app browser will appear here for fast access.</string>
+    <string name="saved_clear_recent">Clear history</string>
+    <string name="saved_delete_desc">Remove item</string>
+
+    <!-- Settings Screen -->
+    <string name="settings_title">Preferences</string>
+    <string name="settings_section_startup">Startup &amp; Browsing</string>
+    <string name="settings_default_portal">Default portal</string>
+    <string name="settings_auto_open_title">Open default portal on launch</string>
+    <string name="settings_auto_open_subtitle">Jump straight into your default MatejMail site when opening the app</string>
+    <string name="settings_desktop_title">Request desktop site</string>
+    <string name="settings_desktop_subtitle">Use a desktop browser user-agent across MatejMail portals</string>
+    <string name="settings_section_appearance">Appearance</string>
+    <string name="settings_theme_label">Theme</string>
+    <string name="settings_theme_system">System</string>
+    <string name="settings_theme_light">Light</string>
+    <string name="settings_theme_dark">Dark</string>
+    <string name="settings_section_privacy">Storage &amp; Session</string>
+    <string name="settings_clear_cache_title">Clear browser cache &amp; cookies</string>
+    <string name="settings_clear_cache_subtitle">Signs out of active web sessions and clears cached files</string>
+    <string name="settings_clear_cache_done">Browser cache and cookies cleared</string>
+    <string name="settings_section_domains">Configured MatejMail Domains (7)</string>
+</resources>
